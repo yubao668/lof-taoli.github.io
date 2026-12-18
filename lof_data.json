@@ -803,17 +803,6 @@
     "premium_prev": -0.72
   },
   {
-    "code": "160323",
-    "name": "华夏磐泰混合(LOF)-A",
-    "price": 1.669,
-    "nav_prev": 1.6775,
-    "nav_estimated": 68.3431,
-    "index_name": "沪深300指数",
-    "index_change": 3974.1,
-    "premium_estimated": -97.56,
-    "premium_prev": -0.51
-  },
-  {
     "code": "161728",
     "name": "招商瑞智优选灵活配置混合(LOF)",
     "price": 1.38,
@@ -2513,7 +2502,7 @@
     "price": 2.791,
     "nav_prev": 2.7698,
     "nav_estimated": null,
-    "index_name": "中证TMT产业主题指数收益率×60%+中证全债指数收益率×4",
+    "index_name": "中债-国债总财富(1-3年)指数收益率×50%+中证TMT产",
     "index_change": null,
     "premium_estimated": null,
     "premium_prev": 0.77
@@ -2660,6 +2649,17 @@
     "index_change": null,
     "premium_estimated": null,
     "premium_prev": -0.59
+  },
+  {
+    "code": "160323",
+    "name": "华夏磐泰混合(LOF)-A",
+    "price": 1.669,
+    "nav_prev": 1.6775,
+    "nav_estimated": null,
+    "index_name": "中债-综合财富(总值)指数收益率×70%+中证800指数收益",
+    "index_change": null,
+    "premium_estimated": null,
+    "premium_prev": -0.51
   },
   {
     "code": "501059",
