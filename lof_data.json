@@ -11,6 +11,226 @@
     "premium_prev": 8.02
   },
   {
+    "code": "150011",
+    "name": "国泰估值优势混合(LOF)-进取",
+    "price": 0.523,
+    "nav_prev": 0.498,
+    "nav_estimated": 0.498,
+    "index_name": "中证100指数",
+    "index_change": 0.0,
+    "premium_estimated": 5.02,
+    "premium_prev": 5.02
+  },
+  {
+    "code": "163110",
+    "name": "申万菱信量化小盘股票(LOF)-A",
+    "price": 2.109,
+    "nav_prev": 2.0823,
+    "nav_estimated": 2.0823,
+    "index_name": "中证100指数",
+    "index_change": 0.0,
+    "premium_estimated": 1.28,
+    "premium_prev": 1.28
+  },
+  {
+    "code": "165309",
+    "name": "建信沪深300指数(LOF)",
+    "price": 1.72,
+    "nav_prev": 1.7038,
+    "nav_estimated": 1.7038,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.95,
+    "premium_prev": 0.95
+  },
+  {
+    "code": "160512",
+    "name": "博时卓越品牌混合(LOF)-A",
+    "price": 1.968,
+    "nav_prev": 1.953,
+    "nav_estimated": 1.953,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.77,
+    "premium_prev": 0.77
+  },
+  {
+    "code": "160505",
+    "name": "博时主题行业混合(LOF)",
+    "price": 0.885,
+    "nav_prev": 0.881,
+    "nav_estimated": 0.881,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.45,
+    "premium_prev": 0.45
+  },
+  {
+    "code": "160613",
+    "name": "鹏华盛世创新混合(LOF)-A",
+    "price": 1.296,
+    "nav_prev": 1.2913,
+    "nav_estimated": 1.2913,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.36,
+    "premium_prev": 0.36
+  },
+  {
+    "code": "160616",
+    "name": "鹏华中证500指数(LOF)-A",
+    "price": 1.968,
+    "nav_prev": 1.9649,
+    "nav_estimated": 1.9649,
+    "index_name": "中证500指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.16,
+    "premium_prev": 0.16
+  },
+  {
+    "code": "160311",
+    "name": "华夏蓝筹核心混合(LOF)-A",
+    "price": 1.261,
+    "nav_prev": 1.259,
+    "nav_estimated": 1.259,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.16,
+    "premium_prev": 0.16
+  },
+  {
+    "code": "160611",
+    "name": "鹏华优质治理混合(LOF)-A",
+    "price": 1.341,
+    "nav_prev": 1.3392,
+    "nav_estimated": 1.3392,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.13,
+    "premium_prev": 0.13
+  },
+  {
+    "code": "161810",
+    "name": "银华内需精选混合(LOF)-A",
+    "price": 3.715,
+    "nav_prev": 3.711,
+    "nav_estimated": 3.711,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.11,
+    "premium_prev": 0.11
+  },
+  {
+    "code": "163801",
+    "name": "中银中国精选混合(LOF)-A",
+    "price": 0.679,
+    "nav_prev": 0.6784,
+    "nav_estimated": 0.6784,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.09,
+    "premium_prev": 0.09
+  },
+  {
+    "code": "160805",
+    "name": "长盛同智优势成长混合(LOF)",
+    "price": 0.606,
+    "nav_prev": 0.6055,
+    "nav_estimated": 0.6055,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.08,
+    "premium_prev": 0.08
+  },
+  {
+    "code": "163407",
+    "name": "兴全沪深300指数增强(LOF)-A",
+    "price": 2.488,
+    "nav_prev": 2.4873,
+    "nav_estimated": 2.4873,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.03,
+    "premium_prev": 0.03
+  },
+  {
+    "code": "160706",
+    "name": "嘉实沪深300ETF联接(LOF)-A",
+    "price": 1.038,
+    "nav_prev": 1.0377,
+    "nav_estimated": 1.0377,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": 0.03,
+    "premium_prev": 0.03
+  },
+  {
+    "code": "160615",
+    "name": "鹏华沪深300ETF联接(LOF)-A",
+    "price": 1.224,
+    "nav_prev": 1.2263,
+    "nav_estimated": 1.2263,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.19,
+    "premium_prev": -0.19
+  },
+  {
+    "code": "161706",
+    "name": "招商优质成长混合(LOF)",
+    "price": 3.82,
+    "nav_prev": 3.83,
+    "nav_estimated": 3.83,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.26,
+    "premium_prev": -0.26
+  },
+  {
+    "code": "160212",
+    "name": "国泰估值优势混合(LOF)-A",
+    "price": 3.906,
+    "nav_prev": 3.9176,
+    "nav_estimated": 3.9176,
+    "index_name": "中证100指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.3,
+    "premium_prev": -0.3
+  },
+  {
+    "code": "160807",
+    "name": "长盛沪深300指数(LOF)-A",
+    "price": 1.588,
+    "nav_prev": 1.5951,
+    "nav_estimated": 1.5951,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.45,
+    "premium_prev": -0.45
+  },
+  {
+    "code": "150044",
+    "name": "海富通稳进增利债券(LOF)-A",
+    "price": 1.144,
+    "nav_prev": 1.15,
+    "nav_estimated": 1.15,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.52,
+    "premium_prev": -0.52
+  },
+  {
+    "code": "160607",
+    "name": "鹏华价值优势混合(LOF)",
+    "price": 0.733,
+    "nav_prev": 0.737,
+    "nav_estimated": 0.737,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.54,
+    "premium_prev": -0.54
+  },
+  {
     "code": "501227",
     "name": "泓德红利优选混合(LOF)-A",
     "price": 1.038,
@@ -22,6 +242,138 @@
     "premium_prev": -0.58
   },
   {
+    "code": "160211",
+    "name": "国泰中小盘成长混合(LOF)",
+    "price": 2.559,
+    "nav_prev": 2.574,
+    "nav_estimated": 2.574,
+    "index_name": "中证500指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.58,
+    "premium_prev": -0.58
+  },
+  {
+    "code": "163402",
+    "name": "兴全趋势投资混合(LOF)",
+    "price": 0.722,
+    "nav_prev": 0.7264,
+    "nav_estimated": 0.7264,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.61,
+    "premium_prev": -0.61
+  },
+  {
+    "code": "161005",
+    "name": "富国天惠精选成长混合(LOF)-A",
+    "price": 2.497,
+    "nav_prev": 2.5165,
+    "nav_estimated": 2.5165,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.77,
+    "premium_prev": -0.77
+  },
+  {
+    "code": "165512",
+    "name": "中信保诚新机遇混合(LOF)",
+    "price": 1.266,
+    "nav_prev": 1.2772,
+    "nav_estimated": 1.2772,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.88,
+    "premium_prev": -0.88
+  },
+  {
+    "code": "162207",
+    "name": "宏利效率优选混合(LOF)",
+    "price": 1.132,
+    "nav_prev": 1.1425,
+    "nav_estimated": 1.1425,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.92,
+    "premium_prev": -0.92
+  },
+  {
+    "code": "163302",
+    "name": "大摩资源优选混合(LOF)",
+    "price": 0.926,
+    "nav_prev": 0.9346,
+    "nav_estimated": 0.9346,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.92,
+    "premium_prev": -0.92
+  },
+  {
+    "code": "162605",
+    "name": "景顺长城鼎益混合(LOF)-A",
+    "price": 1.212,
+    "nav_prev": 1.224,
+    "nav_estimated": 1.224,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -0.98,
+    "premium_prev": -0.98
+  },
+  {
+    "code": "161610",
+    "name": "融通领先成长混合(LOF)-A",
+    "price": 1.268,
+    "nav_prev": 1.281,
+    "nav_estimated": 1.281,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -1.01,
+    "premium_prev": -1.01
+  },
+  {
+    "code": "162607",
+    "name": "景顺长城资源垄断混合(LOF)-A",
+    "price": 0.492,
+    "nav_prev": 0.497,
+    "nav_estimated": 0.497,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -1.01,
+    "premium_prev": -1.01
+  },
+  {
+    "code": "160910",
+    "name": "大成创新成长混合(LOF)-A",
+    "price": 0.954,
+    "nav_prev": 0.967,
+    "nav_estimated": 0.967,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -1.34,
+    "premium_prev": -1.34
+  },
+  {
+    "code": "162006",
+    "name": "长城久富核心成长混合(LOF)-A",
+    "price": 1.44,
+    "nav_prev": 1.4602,
+    "nav_estimated": 1.4602,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -1.38,
+    "premium_prev": -1.38
+  },
+  {
+    "code": "150010",
+    "name": "国泰估值优势混合(LOF)-优先",
+    "price": 1.154,
+    "nav_prev": 1.171,
+    "nav_estimated": 1.171,
+    "index_name": "中证100指数",
+    "index_change": 0.0,
+    "premium_estimated": -1.45,
+    "premium_prev": -1.45
+  },
+  {
     "code": "160716",
     "name": "嘉实中证锐联基本面50指数(LOF)-A",
     "price": 2.13,
@@ -31,6 +383,28 @@
     "index_change": 0.0,
     "premium_estimated": -1.64,
     "premium_prev": -1.64
+  },
+  {
+    "code": "150045",
+    "name": "海富通稳进增利债券(LOF)-B",
+    "price": 1.651,
+    "nav_prev": 1.69,
+    "nav_estimated": 1.69,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -2.31,
+    "premium_prev": -2.31
+  },
+  {
+    "code": "161811",
+    "name": "银华沪深300指数(LOF)",
+    "price": 0.783,
+    "nav_prev": 1.0,
+    "nav_estimated": 1.0,
+    "index_name": "沪深300指数",
+    "index_change": 0.0,
+    "premium_estimated": -21.7,
+    "premium_prev": -21.7
   },
   {
     "code": "163114",
@@ -132,28 +506,6 @@
     "premium_prev": 18.6
   },
   {
-    "code": "150011",
-    "name": "国泰估值优势混合(LOF)-进取",
-    "price": 0.523,
-    "nav_prev": 0.498,
-    "nav_estimated": 19.3317,
-    "index_name": "中证100指数",
-    "index_change": 3781.87,
-    "premium_estimated": -97.29,
-    "premium_prev": 5.02
-  },
-  {
-    "code": "163110",
-    "name": "申万菱信量化小盘股票(LOF)-A",
-    "price": 2.109,
-    "nav_prev": 2.0823,
-    "nav_estimated": 80.8321,
-    "index_name": "中证100指数",
-    "index_change": 3781.87,
-    "premium_estimated": -97.39,
-    "premium_prev": 1.28
-  },
-  {
     "code": "161039",
     "name": "富国中证1000指数增强(LOF)-A",
     "price": 2.206,
@@ -163,28 +515,6 @@
     "index_change": 3781.87,
     "premium_estimated": -97.41,
     "premium_prev": 0.43
-  },
-  {
-    "code": "160212",
-    "name": "国泰估值优势混合(LOF)-A",
-    "price": 3.906,
-    "nav_prev": 3.9176,
-    "nav_estimated": 152.0761,
-    "index_name": "中证100指数",
-    "index_change": 3781.87,
-    "premium_estimated": -97.43,
-    "premium_prev": -0.3
-  },
-  {
-    "code": "150010",
-    "name": "国泰估值优势混合(LOF)-优先",
-    "price": 1.154,
-    "nav_prev": 1.171,
-    "nav_estimated": 45.4567,
-    "index_name": "中证100指数",
-    "index_change": 3781.87,
-    "premium_estimated": -97.46,
-    "premium_prev": -1.45
   },
   {
     "code": "165313",
@@ -341,28 +671,6 @@
     "premium_prev": 0.69
   },
   {
-    "code": "160512",
-    "name": "博时卓越品牌混合(LOF)-A",
-    "price": 1.968,
-    "nav_prev": 1.953,
-    "nav_estimated": 79.051,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.51,
-    "premium_prev": 0.77
-  },
-  {
-    "code": "165309",
-    "name": "建信沪深300指数(LOF)",
-    "price": 1.72,
-    "nav_prev": 1.7038,
-    "nav_estimated": 68.9642,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.51,
-    "premium_prev": 0.95
-  },
-  {
     "code": "501220",
     "name": "国泰行业轮动股票(FOF-LOF)-A",
     "price": 0.7,
@@ -427,28 +735,6 @@
     "index_change": 3947.67,
     "premium_estimated": -97.52,
     "premium_prev": 0.3
-  },
-  {
-    "code": "160613",
-    "name": "鹏华盛世创新混合(LOF)-A",
-    "price": 1.296,
-    "nav_prev": 1.2913,
-    "nav_estimated": 52.2676,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.52,
-    "premium_prev": 0.36
-  },
-  {
-    "code": "160505",
-    "name": "博时主题行业混合(LOF)",
-    "price": 0.885,
-    "nav_prev": 0.881,
-    "nav_estimated": 35.66,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.52,
-    "premium_prev": 0.45
   },
   {
     "code": "160326",
@@ -570,94 +856,6 @@
     "index_change": 3947.67,
     "premium_estimated": -97.53,
     "premium_prev": 0.05
-  },
-  {
-    "code": "163407",
-    "name": "兴全沪深300指数增强(LOF)-A",
-    "price": 2.488,
-    "nav_prev": 2.4873,
-    "nav_estimated": 100.6777,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": 0.03
-  },
-  {
-    "code": "161810",
-    "name": "银华内需精选混合(LOF)-A",
-    "price": 3.715,
-    "nav_prev": 3.711,
-    "nav_estimated": 150.2091,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": 0.11
-  },
-  {
-    "code": "160615",
-    "name": "鹏华沪深300ETF联接(LOF)-A",
-    "price": 1.224,
-    "nav_prev": 1.2263,
-    "nav_estimated": 49.6366,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": -0.19
-  },
-  {
-    "code": "160611",
-    "name": "鹏华优质治理混合(LOF)-A",
-    "price": 1.341,
-    "nav_prev": 1.3392,
-    "nav_estimated": 54.2064,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": 0.13
-  },
-  {
-    "code": "160311",
-    "name": "华夏蓝筹核心混合(LOF)-A",
-    "price": 1.261,
-    "nav_prev": 1.259,
-    "nav_estimated": 50.9602,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": 0.16
-  },
-  {
-    "code": "160805",
-    "name": "长盛同智优势成长混合(LOF)",
-    "price": 0.606,
-    "nav_prev": 0.6055,
-    "nav_estimated": 24.5086,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": 0.08
-  },
-  {
-    "code": "160706",
-    "name": "嘉实沪深300ETF联接(LOF)-A",
-    "price": 1.038,
-    "nav_prev": 1.0377,
-    "nav_estimated": 42.0027,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": 0.03
-  },
-  {
-    "code": "163801",
-    "name": "中银中国精选混合(LOF)-A",
-    "price": 0.679,
-    "nav_prev": 0.6784,
-    "nav_estimated": 27.4594,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.53,
-    "premium_prev": 0.09
   },
   {
     "code": "163418",
@@ -823,61 +1021,6 @@
     "index_change": 3947.67,
     "premium_estimated": -97.54,
     "premium_prev": -0.51
-  },
-  {
-    "code": "150044",
-    "name": "海富通稳进增利债券(LOF)-A",
-    "price": 1.144,
-    "nav_prev": 1.15,
-    "nav_estimated": 46.5482,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.54,
-    "premium_prev": -0.52
-  },
-  {
-    "code": "160807",
-    "name": "长盛沪深300指数(LOF)-A",
-    "price": 1.588,
-    "nav_prev": 1.5951,
-    "nav_estimated": 64.5644,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.54,
-    "premium_prev": -0.45
-  },
-  {
-    "code": "160607",
-    "name": "鹏华价值优势混合(LOF)",
-    "price": 0.733,
-    "nav_prev": 0.737,
-    "nav_estimated": 29.8313,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.54,
-    "premium_prev": -0.54
-  },
-  {
-    "code": "161706",
-    "name": "招商优质成长混合(LOF)",
-    "price": 3.82,
-    "nav_prev": 3.83,
-    "nav_estimated": 155.0258,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.54,
-    "premium_prev": -0.26
-  },
-  {
-    "code": "163402",
-    "name": "兴全趋势投资混合(LOF)",
-    "price": 0.722,
-    "nav_prev": 0.7264,
-    "nav_estimated": 29.4023,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.54,
-    "premium_prev": -0.61
   },
   {
     "code": "501211",
@@ -1100,83 +1243,6 @@
     "premium_prev": -0.67
   },
   {
-    "code": "165512",
-    "name": "中信保诚新机遇混合(LOF)",
-    "price": 1.266,
-    "nav_prev": 1.2772,
-    "nav_estimated": 51.6968,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.55,
-    "premium_prev": -0.88
-  },
-  {
-    "code": "161610",
-    "name": "融通领先成长混合(LOF)-A",
-    "price": 1.268,
-    "nav_prev": 1.281,
-    "nav_estimated": 51.8507,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.55,
-    "premium_prev": -1.01
-  },
-  {
-    "code": "162207",
-    "name": "宏利效率优选混合(LOF)",
-    "price": 1.132,
-    "nav_prev": 1.1425,
-    "nav_estimated": 46.2446,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.55,
-    "premium_prev": -0.92
-  },
-  {
-    "code": "162607",
-    "name": "景顺长城资源垄断混合(LOF)-A",
-    "price": 0.492,
-    "nav_prev": 0.497,
-    "nav_estimated": 20.1169,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.55,
-    "premium_prev": -1.01
-  },
-  {
-    "code": "161005",
-    "name": "富国天惠精选成长混合(LOF)-A",
-    "price": 2.497,
-    "nav_prev": 2.5165,
-    "nav_estimated": 101.8596,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.55,
-    "premium_prev": -0.77
-  },
-  {
-    "code": "163302",
-    "name": "大摩资源优选混合(LOF)",
-    "price": 0.926,
-    "nav_prev": 0.9346,
-    "nav_estimated": 37.8295,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.55,
-    "premium_prev": -0.92
-  },
-  {
-    "code": "162605",
-    "name": "景顺长城鼎益混合(LOF)-A",
-    "price": 1.212,
-    "nav_prev": 1.224,
-    "nav_estimated": 49.5435,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.55,
-    "premium_prev": -0.98
-  },
-  {
     "code": "501217",
     "name": "华夏行业配置股票(FOF-LOF)-A",
     "price": 0.819,
@@ -1298,28 +1364,6 @@
     "premium_prev": -1.06
   },
   {
-    "code": "160910",
-    "name": "大成创新成长混合(LOF)-A",
-    "price": 0.954,
-    "nav_prev": 0.967,
-    "nav_estimated": 39.141,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.56,
-    "premium_prev": -1.34
-  },
-  {
-    "code": "162006",
-    "name": "长城久富核心成长混合(LOF)-A",
-    "price": 1.44,
-    "nav_prev": 1.4602,
-    "nav_estimated": 59.1041,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.56,
-    "premium_prev": -1.38
-  },
-  {
     "code": "160526",
     "name": "博时优势企业灵活配置混合(LOF)-A",
     "price": 1.192,
@@ -1419,17 +1463,6 @@
     "premium_prev": -1.88
   },
   {
-    "code": "150045",
-    "name": "海富通稳进增利债券(LOF)-B",
-    "price": 1.651,
-    "nav_prev": 1.69,
-    "nav_estimated": 68.4056,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -97.59,
-    "premium_prev": -2.31
-  },
-  {
     "code": "501039",
     "name": "汇添富睿丰混合(LOF)-A",
     "price": 1.119,
@@ -1472,17 +1505,6 @@
     "index_change": 4451.96,
     "premium_estimated": -97.89,
     "premium_prev": -4.1
-  },
-  {
-    "code": "161811",
-    "name": "银华沪深300指数(LOF)",
-    "price": 0.783,
-    "nav_prev": 1.0,
-    "nav_estimated": 40.4767,
-    "index_name": "沪深300指数",
-    "index_change": 3947.67,
-    "premium_estimated": -98.07,
-    "premium_prev": -21.7
   },
   {
     "code": "168002",
@@ -1551,17 +1573,6 @@
     "premium_prev": 0.04
   },
   {
-    "code": "160616",
-    "name": "鹏华中证500指数(LOF)-A",
-    "price": 1.968,
-    "nav_prev": 1.9649,
-    "nav_estimated": 129.2792,
-    "index_name": "中证500指数",
-    "index_change": 6479.43,
-    "premium_estimated": -98.48,
-    "premium_prev": 0.16
-  },
-  {
     "code": "501097",
     "name": "国寿安保科技创新混合(LOF)",
     "price": 1.388,
@@ -1593,17 +1604,6 @@
     "index_change": 6479.43,
     "premium_estimated": -98.49,
     "premium_prev": -0.38
-  },
-  {
-    "code": "160211",
-    "name": "国泰中小盘成长混合(LOF)",
-    "price": 2.559,
-    "nav_prev": 2.574,
-    "nav_estimated": 169.3545,
-    "index_name": "中证500指数",
-    "index_change": 6479.43,
-    "premium_estimated": -98.49,
-    "premium_prev": -0.58
   },
   {
     "code": "169301",
