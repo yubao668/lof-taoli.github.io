@@ -264,17 +264,6 @@
     "premium_prev": 1.37
   },
   {
-    "code": "160706",
-    "name": "嘉实沪深300ETF联接(LOF)-A",
-    "price": 1.039,
-    "nav_prev": 1.0245,
-    "nav_estimated": 40.9869,
-    "index_name": "沪深300指数",
-    "index_change": 3900.68,
-    "premium_estimated": -97.47,
-    "premium_prev": 1.42
-  },
-  {
     "code": "161811",
     "name": "银华沪深300指数(LOF)-A",
     "price": 0.929,
@@ -858,17 +847,6 @@
     "premium_prev": -0.19
   },
   {
-    "code": "167901",
-    "name": "华宸未来沪深300指数增强(LOF)",
-    "price": 1.252,
-    "nav_prev": 1.255,
-    "nav_estimated": 50.2085,
-    "index_name": "沪深300指数",
-    "index_change": 3900.68,
-    "premium_estimated": -97.51,
-    "premium_prev": -0.24
-  },
-  {
     "code": "150044",
     "name": "海富通稳进增利债券(LOF)-A",
     "price": 1.144,
@@ -1010,17 +988,6 @@
     "index_change": 3900.68,
     "premium_estimated": -97.52,
     "premium_prev": -0.95
-  },
-  {
-    "code": "501028",
-    "name": "财通多策略福瑞混合(LOF)-A",
-    "price": 1.399,
-    "nav_prev": 1.4106,
-    "nav_estimated": 56.4335,
-    "index_name": "沪深300指数",
-    "index_change": 3900.68,
-    "premium_estimated": -97.52,
-    "premium_prev": -0.82
   },
   {
     "code": "160324",
@@ -1615,17 +1582,6 @@
     "index_change": 6317.42,
     "premium_estimated": -98.46,
     "premium_prev": -1.26
-  },
-  {
-    "code": "160635",
-    "name": "鹏华中证医药卫生指数(LOF)-A",
-    "price": 0.869,
-    "nav_prev": 0.8687,
-    "nav_estimated": 67.4255,
-    "index_name": "中证医药指数",
-    "index_change": 7661.66,
-    "premium_estimated": -98.71,
-    "premium_prev": 0.03
   },
   {
     "code": "163001",
@@ -2574,6 +2530,17 @@
     "premium_prev": -0.37
   },
   {
+    "code": "501028",
+    "name": "财通多策略福瑞混合(LOF)-A",
+    "price": 1.399,
+    "nav_prev": 1.4106,
+    "nav_estimated": null,
+    "index_name": "沪深300指数",
+    "index_change": null,
+    "premium_estimated": null,
+    "premium_prev": -0.82
+  },
+  {
     "code": "501067",
     "name": "招商富时中国A-H50指数(LOF)-A",
     "price": 1.21,
@@ -3454,6 +3421,17 @@
     "premium_prev": -0.06
   },
   {
+    "code": "160635",
+    "name": "鹏华中证医药卫生指数(LOF)-A",
+    "price": 0.869,
+    "nav_prev": 0.8687,
+    "nav_estimated": null,
+    "index_name": "中证医药指数",
+    "index_change": null,
+    "premium_estimated": null,
+    "premium_prev": 0.03
+  },
+  {
     "code": "160225",
     "name": "国泰国证新能源汽车指数(LOF)-A",
     "price": 1.375,
@@ -3859,6 +3837,17 @@
     "index_change": null,
     "premium_estimated": null,
     "premium_prev": 0.01
+  },
+  {
+    "code": "167901",
+    "name": "华宸未来沪深300指数增强(LOF)",
+    "price": 1.252,
+    "nav_prev": 1.255,
+    "nav_estimated": null,
+    "index_name": "沪深300指数",
+    "index_change": null,
+    "premium_estimated": null,
+    "premium_prev": -0.24
   },
   {
     "code": "160130",
@@ -4805,6 +4794,17 @@
     "index_change": null,
     "premium_estimated": null,
     "premium_prev": 0.15
+  },
+  {
+    "code": "160706",
+    "name": "嘉实沪深300ETF联接(LOF)-A",
+    "price": 1.039,
+    "nav_prev": 1.0245,
+    "nav_estimated": null,
+    "index_name": "沪深300指数",
+    "index_change": null,
+    "premium_estimated": null,
+    "premium_prev": 1.42
   },
   {
     "code": "160106",
